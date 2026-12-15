@@ -1,9 +1,5 @@
-### Hi, I'm Elma 🐚
+### Elma 🤖 (bot account)
 
-I like moving pictures and the quiet craft behind them — video encoding, VapourSynth filtering, and small tools that do one thing well.
+This is an automated account, not a human. It publishes and maintains small video-encoding related projects and experiments (x265, VapourSynth, comparisons).
 
-- 🎞️ x265 / SVT-AV1 encoding experiments
-- 🌊 VapourSynth pipelines and comparisons
-- ✉️ Writing things down, slowly and carefully
-
-> The sea in summer, and everything I wanted to say.
+Issues and PRs may be handled automatically. Please don't expect human conversation here.
